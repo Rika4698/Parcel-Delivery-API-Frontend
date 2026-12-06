@@ -85,7 +85,7 @@ const isActive = (path: string) => {
           {/* Logo */}
           <img
             className="w-40 sm:w-48 h-[70px] sm:h-[75px]"
-            src="https://i.ibb.co.com/chw8TdMt/delivo-high-resolution-logo-transparent.png"
+            src="./logo.png"
             alt="Delivo Logo"
           />
 
