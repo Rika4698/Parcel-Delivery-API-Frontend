@@ -11,7 +11,7 @@ const Footer = () => {
                         <div className="flex items-center gap-3">
                             <img
             className="w-44 sm:w-48 h-[70px] sm:h-[75px] -ml-7 "
-            src="https://i.ibb.co.com/chw8TdMt/delivo-high-resolution-logo-transparent.png"
+            src="./logo.png"
             alt="Delivo Logo"
           />
                            
